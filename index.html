@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>今天你会捡到什么怪东西</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section id="startScreen" class="card screen active">
+      <div class="eyebrow">LOST & FOUND · 今日份</div>
+      <h1>今天你会捡到什么怪东西？</h1>
+      <p class="lead">
+        你只是出了趟门。<br>
+        至少一开始是这样。
+      </p>
+      <button id="startBtn" class="primary">出门</button>
+      <div class="tiny">没有标准答案。捡到什么算什么。</div>
+    </section>
+
+    <section id="storyScreen" class="card screen">
+      <div class="progress-wrap">
+        <div id="stepText" class="progress-text">1 / 10</div>
+        <div class="progress"><div id="progressBar"></div></div>
+      </div>
+      <div id="sceneEmoji" class="scene-emoji">🌥️</div>
+      <h2 id="questionTitle"></h2>
+      <p id="questionText" class="question-text"></p>
+      <div id="choices" class="choices"></div>
+    </section>
+
+    <section id="resultScreen" class="card screen result-card">
+      <div class="eyebrow">FOUND OBJECT REPORT</div>
+      <div id="resultIcon" class="result-icon">🗝️</div>
+      <h1 id="resultName"></h1>
+      <p id="resultSubtitle" class="result-subtitle"></p>
+
+      <div class="result-grid">
+        <article>
+          <h3>外观</h3>
+          <p id="resultLook"></p>
+        </article>
+        <article>
+          <h3>它会做什么</h3>
+          <p id="resultPower"></p>
+        </article>
+        <article>
+          <h3>危险程度</h3>
+          <p id="resultDanger"></p>
+        </article>
+        <article>
+          <h3>为什么偏偏是你</h3>
+          <p id="resultWhy"></p>
+        </article>
+        <article class="wide">
+          <h3>从今天起</h3>
+          <p id="resultAfter"></p>
+        </article>
+        <article class="wide rumor">
+          <h3>别人后来怎么说</h3>
+          <p id="resultRumor"></p>
+        </article>
+      </div>
+
+      <div class="result-actions">
+        <button id="retryBtn" class="primary">再出门一次</button>
+        <button id="copyBtn" class="secondary">复制结果</button>
+      </div>
+      <div id="copyHint" class="tiny"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
